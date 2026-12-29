@@ -1,6 +1,6 @@
 # My programming blog
 
-I started this blog to get back into the habit of writing about what I build. The posts cover [my first Firefox extension](content/posts/web-extension.md) and [a Discord bot for my friends](content/posts/discord-bot.md). [The first post](content/posts/first-post.md) explains why I started.
+I started this blog to get back into the habit of writing about what I build. I wrote about [my first Firefox extension](static/media/extension.gif) and [a Discord bot for my friends](content/posts/discord-bot.md). [The first post](content/posts/first-post.md) explains why I started.
 
 ![Hugo home page listing the Discord bot, Firefox extension and introductory posts](docs/posts.png)
 
