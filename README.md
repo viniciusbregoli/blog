@@ -1,70 +1,25 @@
-# My Programming Blog
+# My programming blog
 
-An implementation of hugo blog to end my brainrot.
+I started this blog to get back into the habit of writing about what I build. I wrote about [my first Firefox extension](static/media/extension.gif) and [a Discord bot for my friends](content/posts/discord-bot.md). [The first post](content/posts/first-post.md) explains why I started.
 
-## Getting Started
+![Hugo home page listing the Discord bot, Firefox extension and introductory posts](docs/posts.png)
 
-### Run Development Server
+## Preview the site
 
-```bash
-hugo server
+This site builds with [Hugo 0.154.5](https://github.com/gohugoio/hugo/releases/tag/v0.154.5). Hugo 0.173.2 rejects the older `languageCode` setting in [hugo.toml](hugo.toml) and `.Site.LanguageCode` in the [base template](layouts/_default/baseof.html).
+
+```sh
+hugo server -D
 ```
 
-Visit http://localhost:1313/
+Open <http://localhost:1313/>. The `-D` flag includes drafts.
 
-### Create a New Post
+## Write a post
 
-```bash
-hugo new content posts/your-post-title.md
+```sh
+hugo new content posts/my-post.md
 ```
 
-This creates a new markdown file in `content/posts/`.
+Edit `content/posts/my-post.md`. The [post template](archetypes/default.md) sets the date and derives the title from the filename. Add a `subtitle` to show a second line on the [home page](layouts/index.html). Set `draft = false` when the post is ready.
 
-### Writing a Post
-
-1. Open the newly created file (e.g., `content/posts/your-post-title.md`)
-2. Edit the front matter:
-   - Change `draft = false` when ready to publish
-   - Update the `title`
-   - Add a `description` (optional but recommended)
-3. Write your content below the `+++` section using Markdown
-
-Example:
-
-````markdown
-+++
-date = '2026-01-02T10:00:00-03:00'
-draft = false
-title = 'My Awesome Post'
-description = 'A short description of what this post is about'
-+++
-
-Your content here with **markdown** formatting!
-
-## Code Examples
-
-Code blocks support syntax highlighting:
-
-```python
-def hello():
-    print("Hello, world!")
-```
-````
-
-````
-
-## Build for Production
-
-Generate static files for deployment:
-
-```bash
-hugo
-````
-
-Files will be created in the `public/` directory.
-
-## Customization
-
-- **Site title & description**: Edit `hugo.toml`
-- **Styling**: Edit `static/css/style.css`
-- **Layouts**: Modify files in `layouts/`
+Run `hugo --minify` to write the site to `public/`. The [stylesheet](static/css/style.css) controls the page layout. Code blocks use the Monokai theme configured in `hugo.toml`.
